@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% block title %}Utilizadores — Settings{% endblock %}
+{% block content %}
+<h1>Settings — Utilizadores &amp; Acessos</h1>
+<p class="small-note" style="margin-bottom:16px;">
+  <a href="/settings/properties">Propriedades</a> ·
+  <a href="/settings/clusters">Clusters</a> ·
+  <a href="/settings/suppliers">Fornecedores</a> ·
+  <a href="/settings/cleaning-types">Tipos de Limpeza</a> ·
+  <a href="/settings/users">Utilizadores</a>
+</p>
+<div class="access-note">Admin: acesso total, incluindo Settings. Operador: Scheduler, SLA e Alertas, sem acesso a Settings.</div>
+
+<div class="card">
+  <table>
+    <thead><tr><th>Nome</th><th>Email</th><th>Papel</th><th>Estado</th><th></th></tr></thead>
+    <tbody>
+    {% for u in users %}
+      <tr>
+        <td>{{ u.full_name }}</td>
+        <td>{{ u.email }}</td>
+        <td><span class="badge badge-{{ 'ok' if u.role=='admin' else 'gray' }}">{{ u.role }}</span></td>
+        <td>{{ 'Ativo' if u.active else 'Inativo' }}</td>
+        <td>
+          {% if u.id != g.user.id %}
+          <form method="post" style="display:inline;">
+            <input type="hidden" name="action" value="toggle_active">
+            <input type="hidden" name="user_id" value="{{ u.id }}">
+            <button class="btn btn-ghost btn-small" type="submit">{{ 'Desativar' if u.active else 'Ativar' }}</button>
+          </form>
+          {% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="card">
+  <h2>Novo utilizador</h2>
+  <form method="post" class="row">
+    <input type="hidden" name="action" value="create">
+    <div><label>Nome completo</label><input type="text" name="full_name" required></div>
+    <div><label>Email</label><input type="email" name="email" required></div>
+    <div><label>Password inicial</label><input type="text" name="password" required></div>
+    <div><label>Papel</label>
+      <select name="role"><option value="operador">Operador</option><option value="admin">Admin</option></select>
+    </div>
+    <button class="btn btn-primary" type="submit">Criar</button>
+  </form>
+</div>
+{% endblock %}

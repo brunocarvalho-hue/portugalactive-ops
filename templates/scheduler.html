@@ -1,0 +1,128 @@
+{% extends 'base.html' %}
+{% block title %}Scheduler{% endblock %}
+{% block content %}
+<h1>Scheduler</h1>
+
+<div class="card">
+  <div class="stat-grid">
+    <div class="stat"><div class="num">{{ n_checkouts }}</div><div class="lbl">Checkouts</div></div>
+    <div class="stat"><div class="num">€{{ '%.0f'|format(total_cost) }}</div><div class="lbl">Custo estimado</div></div>
+    <div class="stat"><div class="num" style="color:{{ 'var(--red)' if n_critical else 'var(--green)' }}">{{ n_critical }}</div><div class="lbl">Críticos (&lt;6 dias)</div></div>
+    <div class="stat"><div class="num" style="color:{{ 'var(--red)' if n_sem else 'var(--green)' }}">{{ n_sem }}</div><div class="lbl">Sem fornecedor</div></div>
+  </div>
+  <div style="margin-top:14px;">
+    <a class="btn btn-ghost btn-small" href="{{ url_for('scheduler', start=prev_start) }}">← 2 semanas antes</a>
+    <span class="small-note" style="display:inline-block; margin:0 10px;">{{ start_date.strftime('%d/%m/%Y') }} — {{ end_date.strftime('%d/%m/%Y') }}</span>
+    <a class="btn btn-ghost btn-small" href="{{ url_for('scheduler', start=next_start) }}">2 semanas depois →</a>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Adicionar checkout</h2>
+  <form method="post" class="row">
+    <input type="hidden" name="action" value="add_checkout">
+    <div style="flex:2;">
+      <label>Propriedade</label>
+      <select name="property_query" required>
+        {% for p in properties %}<option value="{{ p.codigo_pa or p.nick }}">{{ p.titulo }}</option>{% endfor %}
+      </select>
+    </div>
+    <div><label>Data de checkout</label><input type="date" name="checkout_date" required></div>
+    <div><label>Próximo check-in (opcional)</label><input type="date" name="next_checkin_date"></div>
+    <div><label>Tipo de limpeza</label>
+      <select name="cleaning_type_id">
+        {% for ct in cleaning_types %}<option value="{{ ct.id }}" {{ 'selected' if ct.code=='checkin_out' }}>{{ ct.label }}</option>{% endfor %}
+      </select>
+    </div>
+    <div><label>Notas</label><input type="text" name="notas" placeholder="ex: chave no cofre"></div>
+    <button class="btn btn-primary" type="submit">+ Adicionar</button>
+  </form>
+
+  <details style="margin-top:14px;">
+    <summary style="cursor:pointer; font-size:.85rem; color:var(--gray);">Ou colar uma lista (código/nome, data)</summary>
+    <form method="post" style="margin-top:10px;">
+      <input type="hidden" name="action" value="bulk_add">
+      <textarea name="bulk_text" placeholder="0040, 2026-08-14&#10;T3-Seabreeze Duplex, 2026-08-15, chave no cofre"></textarea>
+      <button class="btn btn-secondary btn-small" type="submit" style="margin-top:8px;">Adicionar lista</button>
+    </form>
+  </details>
+
+  <form method="post" style="margin-top:10px;">
+    <input type="hidden" name="action" value="confirm_suggestions">
+    <input type="hidden" name="start_date" value="{{ start_date.isoformat() }}">
+    <input type="hidden" name="end_date" value="{{ end_date.isoformat() }}">
+    <button class="btn btn-secondary btn-small" type="submit">Confirmar todas as sugestões desta janela</button>
+  </form>
+</div>
+
+{% for date, items in by_date %}
+<div class="day-head">
+  <h3>{{ items[0].checkout.checkout_date }}</h3>
+  <span class="count">{{ items|length }} checkout(s)</span>
+</div>
+<div class="card" style="padding:0;">
+<table>
+  <thead><tr><th>Propriedade</th><th>Estado</th><th>Fornecedor sugerido</th><th>Custo</th><th>Estado do job</th><th>Notas</th><th></th></tr></thead>
+  <tbody>
+  {% for r in items %}
+    <tr>
+      <td>{{ r.checkout.titulo }}</td>
+      <td>
+        {% if not r.suggestion %}<span class="badge badge-alta">Sem fornecedor</span>
+        {% elif r.same_day_turn %}<span class="badge badge-media">Turnaround mesmo dia</span>
+        {% elif r.critical %}<span class="badge badge-alta">Crítico · {{ r.days_until }}d</span>
+        {% else %}<span class="badge badge-baixa">Normal</span>{% endif %}
+      </td>
+      <td>
+        <form method="post">
+          <input type="hidden" name="action" value="override">
+          <input type="hidden" name="checkout_id" value="{{ r.checkout.id }}">
+          <select name="supplier_id" onchange="this.form.submit()">
+            <option value="">{{ r.suggestion.nome if r.suggestion else '— nenhum —' }} (sugestão automática)</option>
+            {% for s in suppliers %}
+            <option value="{{ s.id }}" {{ 'selected' if r.job and r.job.overridden and r.job.supplier_id==s.id }}>{{ s.nome }}</option>
+            {% endfor %}
+          </select>
+        </form>
+      </td>
+      <td>{% if r.suggestion %}€{{ '%.2f'|format(r.suggestion.custo) }}{% else %}—{% endif %}</td>
+      <td>
+        {% if r.job %}
+        <form method="post" style="display:inline;">
+          <input type="hidden" name="action" value="mark_status">
+          <input type="hidden" name="job_id" value="{{ r.job.id }}">
+          <select name="status" onchange="this.form.submit()">
+            {% for st in ['sugerido','confirmado','feito','falhado'] %}
+            <option value="{{ st }}" {{ 'selected' if r.job.status==st }}>{{ st }}</option>
+            {% endfor %}
+          </select>
+        </form>
+        {% else %}<span class="small-note">sem job</span>{% endif %}
+      </td>
+      <td>{{ r.checkout.notas or '' }}</td>
+      <td>
+        <form method="post" onsubmit="return confirm('Remover este checkout?')">
+          <input type="hidden" name="action" value="delete_checkout">
+          <input type="hidden" name="checkout_id" value="{{ r.checkout.id }}">
+          <button class="btn btn-ghost btn-small" type="submit">Remover</button>
+        </form>
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<div class="card"><p class="sub">Sem checkouts nesta janela de 2 semanas.</p></div>
+{% endfor %}
+
+<div class="card">
+  <h2>PDF por fornecedor</h2>
+  <p class="sub">Gera o calendário desta janela para um fornecedor específico.</p>
+  <div class="row">
+    {% for s in suppliers %}
+    <a class="btn btn-secondary btn-small" href="{{ url_for('scheduler_pdf', supplier_id=s.id, start=start_date.isoformat()) }}">PDF — {{ s.nome }}</a>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

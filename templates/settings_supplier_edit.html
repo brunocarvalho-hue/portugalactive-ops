@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% block title %}{{ supplier.nome }} — Settings{% endblock %}
+{% block content %}
+<h1>{{ supplier.nome }}</h1>
+<p><a href="{{ url_for('settings_suppliers') }}">← Voltar à lista</a></p>
+<div class="card">
+  <form method="post">
+    <div class="row">
+      <div><label>Área de atuação (concelhos, separados por vírgula)</label><input type="text" name="area_atuacao" value="{{ supplier.area_atuacao }}"></div>
+      <div><label>Estado</label>
+        <select name="estado">
+          {% for opt in ['Activo','Não activo','Por confirmar','Novo — a confirmar'] %}
+          <option value="{{ opt }}" {{ 'selected' if supplier.estado==opt }}>{{ opt }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <div><label>Capacidade / dia</label><input type="number" name="capacidade_dia" value="{{ supplier.capacidade_dia if supplier.capacidade_dia is not none else '' }}"></div>
+      <div><label>Preço / hora (se aplicável)</label><input type="number" step="0.01" name="preco_hora" value="{{ supplier.preco_hora if supplier.preco_hora is not none else '' }}"></div>
+      <div><label>Fornecedor reserva (plano B)</label>
+        <select name="fornecedor_reserva_id">
+          <option value="">— nenhum —</option>
+          {% for a in all_suppliers %}
+          <option value="{{ a.id }}" {{ 'selected' if supplier.fornecedor_reserva_id==a.id }}>{{ a.nome }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    </div>
+    <div class="row"><div><label>Observações</label><textarea name="observacoes">{{ supplier.observacoes or '' }}</textarea></div></div>
+    <button class="btn btn-primary" type="submit">Guardar</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>Preços</h2>
+  <table>
+    <thead><tr><th>Tipologia</th><th>Propriedade (se específico)</th><th>Preço</th><th>Estado</th><th>Notas</th></tr></thead>
+    <tbody>
+    {% for p in pricing %}
+      <tr>
+        <td>{{ p.tipologia or '—' }}</td>
+        <td>{{ p.prop_titulo or '—' }}</td>
+        <td>€{{ '%.2f'|format(p.preco) }}</td>
+        <td>{{ p.estado or '' }}</td>
+        <td>{{ p.notas or '' }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="small-note">Edição de preços individuais ainda não tem formulário próprio nesta versão — diz-me quais mudar e eu ajusto diretamente na base de dados, ou pede-me para adicionar o formulário de edição em linha.</p>
+</div>
+{% endblock %}

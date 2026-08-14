@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block title %}Fornecedores — Settings{% endblock %}
+{% block content %}
+<h1>Settings — Fornecedores</h1>
+<p class="small-note" style="margin-bottom:16px;">
+  <a href="/settings/properties">Propriedades</a> ·
+  <a href="/settings/clusters">Clusters</a> ·
+  <a href="/settings/suppliers">Fornecedores</a> ·
+  <a href="/settings/cleaning-types">Tipos de Limpeza</a> ·
+  <a href="/settings/users">Utilizadores</a>
+</p>
+<div class="card">
+  <table>
+    <thead><tr><th>Fornecedor</th><th>Tipo</th><th>Área</th><th>Estado</th><th>Capacidade/dia</th><th>Reserva</th><th></th></tr></thead>
+    <tbody>
+    {% for s in suppliers %}
+      <tr>
+        <td>{{ s.nome }}</td>
+        <td>{{ s.tipo }}</td>
+        <td>{{ s.area_atuacao }}</td>
+        <td><span class="badge badge-{{ 'ok' if s.estado=='Activo' else ('gray' if s.estado=='Não activo' else 'atencao') }}">{{ s.estado }}</span></td>
+        <td>{{ s.capacidade_dia if s.capacidade_dia is not none else '—' }}</td>
+        <td>{{ backups.get(s.fornecedor_reserva_id, '—') }}</td>
+        <td><a class="btn btn-ghost btn-small" href="{{ url_for('settings_supplier_edit', supplier_id=s.id) }}">Editar</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% block title %}Clusters — Settings{% endblock %}
+{% block content %}
+<h1>Settings — Clusters (Concelhos)</h1>
+<p class="small-note" style="margin-bottom:16px;">
+  <a href="/settings/properties">Propriedades</a> ·
+  <a href="/settings/clusters">Clusters</a> ·
+  <a href="/settings/suppliers">Fornecedores</a> ·
+  <a href="/settings/cleaning-types">Tipos de Limpeza</a> ·
+  <a href="/settings/users">Utilizadores</a>
+</p>
+<div class="access-note">Os 308 concelhos de Portugal, com Tier 1 (macro-região) e o Estado atual da PortugalActive em cada um. Muda o "Estado" e grava.</div>
+<div class="card">
+  <a class="btn btn-ghost btn-small" href="{{ url_for('settings_clusters') }}{{ '' if only_presence else '?presenca=1' }}">
+    {{ 'Ver todos os 308' if only_presence else 'Ver só os que têm presença' }}
+  </a>
+</div>
+<form method="post">
+<div class="card">
+  <table>
+    <thead><tr><th>Macro-Região</th><th>Concelho</th><th>Estado</th></tr></thead>
+    <tbody>
+    {% for c in clusters %}
+      <tr>
+        <td>{{ c.macro_regiao }}</td>
+        <td>{{ c.concelho }}</td>
+        <td>
+          <input type="hidden" name="cluster_id" value="{{ c.id }}">
+          <select name="estado">
+            {% for opt in ['Núcleo','Satélite','Regional','Outlier','Pendente','Sem presença'] %}
+            <option value="{{ opt }}" {{ 'selected' if c.estado==opt }}>{{ opt }}</option>
+            {% endfor %}
+          </select>
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+<button class="btn btn-primary" type="submit">Guardar alterações</button>
+</form>
+{% endblock %}

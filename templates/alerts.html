@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% block title %}Alertas{% endblock %}
+{% block content %}
+<h1>Alertas</h1>
+<div class="access-note">Alertas gerados automaticamente: checkouts críticos sem confirmação, propriedades sem fornecedor com cobertura, turnaround no mesmo dia, e incumprimentos de SLA recorrentes (≥2 nos últimos 30 dias). Cada alerta tem uma ação sugerida.</div>
+
+<div class="card">
+  <form method="post" style="display:inline;">
+    <input type="hidden" name="action" value="scan">
+    <button class="btn btn-primary" type="submit">Procurar novos alertas</button>
+  </form>
+  <span class="small-note" style="margin-left:14px;">
+    Ver:
+    <a href="{{ url_for('alerts_page', estado='aberto') }}">Abertos</a> ·
+    <a href="{{ url_for('alerts_page', estado='em_curso') }}">Em curso</a> ·
+    <a href="{{ url_for('alerts_page', estado='resolvido') }}">Resolvidos</a>
+  </span>
+</div>
+
+<div class="card" style="padding:0;">
+<table>
+  <thead><tr><th>Severidade</th><th>Tipo</th><th>Mensagem</th><th>Fornecedor</th><th>Ação sugerida</th><th>Criado</th><th></th></tr></thead>
+  <tbody>
+  {% for a in alerts %}
+    <tr>
+      <td><span class="badge badge-{{ 'alta' if a.severidade=='alta' else ('media' if a.severidade=='media' else 'baixa') }}">{{ a.severidade }}</span></td>
+      <td><span class="pill">{{ a.tipo }}</span></td>
+      <td>{{ a.mensagem }}</td>
+      <td>{{ a.supplier_nome or '—' }}</td>
+      <td>{{ a.acao_sugerida }}</td>
+      <td>{{ a.created_at }}</td>
+      <td>
+        {% if a.estado != 'resolvido' %}
+        <div class="row" style="gap:6px;">
+          {% if a.checkout_id and a.tipo == 'critico_sem_confirmacao' %}
+          <form method="post" style="display:inline;">
+            <input type="hidden" name="action" value="reassign_backup">
+            <input type="hidden" name="alert_id" value="{{ a.id }}">
+            <button class="btn btn-secondary btn-small" type="submit">Reatribuir ao fornecedor reserva</button>
+          </form>
+          {% endif %}
+          {% if a.estado == 'aberto' %}
+          <form method="post" style="display:inline;">
+            <input type="hidden" name="action" value="em_curso">
+            <input type="hidden" name="alert_id" value="{{ a.id }}">
+            <button class="btn btn-ghost btn-small" type="submit">Marcar em curso</button>
+          </form>
+          {% endif %}
+          <form method="post" style="display:inline;">
+            <input type="hidden" name="action" value="resolve">
+            <input type="hidden" name="alert_id" value="{{ a.id }}">
+            <button class="btn btn-ghost btn-small" type="submit">Resolver</button>
+          </form>
+        </div>
+        {% else %}
+        <span class="small-note">Resolvido {{ a.resolved_at }}</span>
+        {% endif %}
+      </td>
+    </tr>
+  {% else %}
+    <tr><td colspan="7"><p class="sub" style="padding:14px;">Sem alertas neste estado.</p></td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endblock %}

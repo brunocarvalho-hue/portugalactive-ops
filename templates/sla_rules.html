@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% block title %}Regras SLA{% endblock %}
+{% block content %}
+<h1>SLA — Regras</h1>
+<p class="small-note" style="margin-bottom:16px;">
+  <a href="{{ url_for('sla_dashboard') }}">Dashboard</a> ·
+  <a href="{{ url_for('sla_rules_page') }}">Regras</a> ·
+  <a href="{{ url_for('sla_reviews') }}">Importar Reviews</a>
+</p>
+<div class="access-note">Regras globais aplicam-se a todos os fornecedores. Uma regra pode também ser específica de um único fornecedor.</div>
+
+<div class="card">
+  <table>
+    <thead><tr><th>Métrica</th><th>Fornecedor</th><th>Descrição</th><th>Limite</th><th>Penalização</th><th>Estado</th><th></th></tr></thead>
+    <tbody>
+    {% for r in rules %}
+      <tr>
+        <td><span class="pill">{{ r.metric }}</span></td>
+        <td>{{ r.supplier_nome or 'Todos' }}</td>
+        <td>{{ r.descricao }}</td>
+        <td>{{ r.limite }}</td>
+        <td>{{ r.penalizacao or '—' }}</td>
+        <td><span class="badge badge-{{ 'ok' if r.active else 'gray' }}">{{ 'Ativa' if r.active else 'Inativa' }}</span></td>
+        <td>
+          <form method="post" style="display:inline;">
+            <input type="hidden" name="action" value="toggle">
+            <input type="hidden" name="rule_id" value="{{ r.id }}">
+            <button class="btn btn-ghost btn-small" type="submit">{{ 'Desativar' if r.active else 'Ativar' }}</button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="card">
+  <h2>Nova regra</h2>
+  <form method="post" class="row">
+    <input type="hidden" name="action" value="create">
+    <div>
+      <label>Métrica</label>
+      <select name="metric">
+        <option value="pontualidade">Pontualidade</option>
+        <option value="turnaround">Turnaround</option>
+        <option value="qualidade">Qualidade</option>
+      </select>
+    </div>
+    <div>
+      <label>Fornecedor (opcional)</label>
+      <select name="supplier_id">
+        <option value="">Todos os fornecedores</option>
+        {% for s in suppliers %}<option value="{{ s.id }}">{{ s.nome }}</option>{% endfor %}
+      </select>
+    </div>
+    <div style="flex:2;"><label>Descrição</label><input type="text" name="descricao" required placeholder="ex: chegada dentro da janela combinada"></div>
+    <div><label>Limite</label><input type="text" name="limite" required placeholder="ex: ±15 min"></div>
+    <div><label>Penalização</label><input type="text" name="penalizacao" placeholder="ex: alerta + revisão"></div>
+    <button class="btn btn-primary" type="submit">Criar</button>
+  </form>
+</div>
+{% endblock %}

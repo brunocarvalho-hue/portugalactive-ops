@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% block title %}Importar Reviews{% endblock %}
+{% block content %}
+<h1>SLA — Importar Reviews</h1>
+<p class="small-note" style="margin-bottom:16px;">
+  <a href="{{ url_for('sla_dashboard') }}">Dashboard</a> ·
+  {% if g.user.role == 'admin' %}<a href="{{ url_for('sla_rules_page') }}">Regras</a> ·{% endif %}
+  <a href="{{ url_for('sla_reviews') }}">Importar Reviews</a>
+</p>
+<div class="access-note">Regista aqui a review de uma reserva (do Guesty/Airbnb/Booking ou manual). Uma nota de limpeza abaixo de 4/5 conta automaticamente como incumprimento de qualidade para o fornecedor responsável por esse checkout.</div>
+
+<div class="card">
+  <h2>Importar review</h2>
+  <form method="post" class="row">
+    <div style="flex:2;">
+      <label>Checkout / Reserva</label>
+      <select name="checkout_id" required>
+        {% for c in checkouts %}<option value="{{ c.id }}">{{ c.checkout_date }} — {{ c.titulo }}</option>{% endfor %}
+      </select>
+    </div>
+    <div><label>Origem</label><input type="text" name="origem" value="Manual" placeholder="Guesty / Airbnb / Booking / Manual"></div>
+    <div><label>Nota geral (0-5)</label><input type="number" step="0.1" min="0" max="5" name="rating"></div>
+    <div><label>Nota limpeza (0-5)</label><input type="number" step="0.1" min="0" max="5" name="cleanliness_rating" required></div>
+    <div style="flex:2;"><label>Comentário</label><input type="text" name="comentario"></div>
+    <button class="btn btn-primary" type="submit">Importar</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>Reviews recentes</h2>
+  {% if reviews %}
+  <table>
+    <thead><tr><th>Propriedade</th><th>Origem</th><th>Nota geral</th><th>Nota limpeza</th><th>Comentário</th><th>Importada</th></tr></thead>
+    <tbody>
+    {% for r in reviews %}
+      <tr>
+        <td>{{ r.titulo }}</td>
+        <td>{{ r.origem }}</td>
+        <td>{{ r.rating or '—' }}</td>
+        <td>
+          {% if r.cleanliness_rating %}
+          <span class="badge badge-{{ 'ok' if r.cleanliness_rating>=4 else 'critico' }}">{{ r.cleanliness_rating }}/5</span>
+          {% else %}—{% endif %}
+        </td>
+        <td>{{ r.comentario or '' }}</td>
+        <td>{{ r.imported_at }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="sub">Ainda sem reviews importadas.</p>
+  {% endif %}
+</div>
+{% endblock %}

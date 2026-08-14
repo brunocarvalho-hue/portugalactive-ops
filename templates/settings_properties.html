@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block title %}Propriedades — Settings{% endblock %}
+{% block content %}
+<h1>Settings — Propriedades</h1>
+<p class="small-note" style="margin-bottom:16px;">
+  <a href="/settings/properties">Propriedades</a> ·
+  <a href="/settings/clusters">Clusters</a> ·
+  <a href="/settings/suppliers">Fornecedores</a> ·
+  <a href="/settings/cleaning-types">Tipos de Limpeza</a> ·
+  <a href="/settings/users">Utilizadores</a>
+</p>
+<div class="access-note">Só visível para Admins. Aqui podes editar qualquer atributo de propriedade, mudar o cluster/concelho, e acrescentar notas livres (ex.: código da fechadura, wifi, alarme).</div>
+
+<div class="card">
+  <form method="get" class="row">
+    <div><label>Pesquisar</label><input type="text" name="q" value="{{ q }}" placeholder="título, nick ou código PA"></div>
+    <button class="btn btn-secondary" type="submit">Filtrar</button>
+    <a class="btn btn-primary" href="{{ url_for('settings_property_new') }}">+ Nova propriedade</a>
+  </form>
+</div>
+
+<div class="card">
+  <table>
+    <thead><tr><th>Propriedade</th><th>Concelho</th><th>Tipologia</th><th>Código PA</th><th></th></tr></thead>
+    <tbody>
+    {% for p in properties %}
+      <tr>
+        <td>{{ p.titulo }}</td>
+        <td>{{ p.concelho or '—' }}</td>
+        <td>{{ p.tipologia or '—' }}</td>
+        <td>{{ p.codigo_pa or '—' }}</td>
+        <td><a class="btn btn-ghost btn-small" href="{{ url_for('settings_property_edit', property_id=p.id) }}">Editar</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

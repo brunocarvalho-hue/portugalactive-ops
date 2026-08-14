@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% block title %}Início — PortugalActive Ops{% endblock %}
+{% block content %}
+<h1>Olá, {{ g.user.full_name }}</h1>
+<div class="card">
+  <div class="stat-grid">
+    <div class="stat"><div class="num">{{ n_properties }}</div><div class="lbl">Propriedades ativas</div></div>
+    <div class="stat"><div class="num">{{ n_suppliers }}</div><div class="lbl">Fornecedores</div></div>
+    <div class="stat"><div class="num">{{ upcoming }}</div><div class="lbl">Checkouts em 6 dias</div></div>
+    <div class="stat"><div class="num">{{ sem_fornecedor }}</div><div class="lbl">Checkouts sem fornecedor</div></div>
+    <div class="stat"><div class="num" style="color:{{ 'var(--red)' if alta_alerts else 'var(--green)' }}">{{ open_alerts }}</div><div class="lbl">Alertas em aberto</div></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Alertas recentes</h2>
+  <p class="sub">Alertas de prioridade alta e média em aberto.</p>
+  {% if recent_alerts %}
+  <table>
+    <thead><tr><th>Severidade</th><th>Mensagem</th><th>Ação sugerida</th></tr></thead>
+    <tbody>
+    {% for a in recent_alerts %}
+      <tr>
+        <td><span class="badge badge-{{ a.severidade }}">{{ a.severidade }}</span></td>
+        <td>{{ a.mensagem }}</td>
+        <td>{{ a.acao_sugerida }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p style="margin-top:12px;"><a class="btn btn-secondary btn-small" href="{{ url_for('alerts_page') }}">Ver todos os alertas →</a></p>
+  {% else %}
+  <p class="sub">Sem alertas em aberto de momento.</p>
+  {% endif %}
+</div>
+
+<div class="grid-2">
+  <div class="card">
+    <h2>Scheduler</h2>
+    <p class="sub">Vê os checkouts das próximas 2 semanas e as sugestões de fornecedor.</p>
+    <a class="btn btn-primary" href="{{ url_for('scheduler') }}">Abrir Scheduler</a>
+  </div>
+  <div class="card">
+    <h2>SLA &amp; Qualidade</h2>
+    <p class="sub">Cumprimento por fornecedor e importação de reviews.</p>
+    <a class="btn btn-primary" href="{{ url_for('sla_dashboard') }}">Abrir SLA</a>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,2393 @@
+{
+ "properties": [
+  {
+   "codigo": "0040",
+   "nick": "T0-Buganvílias-QF",
+   "titulo": "Buganvílias House at Fountain Retreat I Pool & Sports",
+   "tipo": "Apartment",
+   "tipologia": "T0",
+   "tier": "Premium",
+   "morada": "Rua da Fonte 101, 4905-356 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta da Fonte"
+  },
+  {
+   "codigo": "0041",
+   "nick": "T0-Fonte-QF",
+   "titulo": "Fountain Cottage at Fountain Retreat I Pool & Sports",
+   "tipo": "Apartment",
+   "tipologia": "T0",
+   "tier": "Premium",
+   "morada": "Rua da Fonte 101, 4905-356 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta da Fonte"
+  },
+  {
+   "codigo": "",
+   "nick": "T1 - Filigree Plaza",
+   "titulo": "Filigree Plaza by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T1",
+   "tier": "Por confirmar",
+   "morada": "Largo do Instituto Histórico do Minho 6, 4900-522 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T1 - Saltwind Studio",
+   "titulo": "Saltwind Studio by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T1",
+   "tier": "Por confirmar",
+   "morada": "Rua José do Rego Lopes 31, 4935-227 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T1+1 - Atlas Hideway",
+   "titulo": "Atlas Hideway by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T1+1",
+   "tier": "Por confirmar",
+   "morada": "R. das Rosas 17, 4935-058 Darque, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T1+1-Bob Dylan ATL",
+   "titulo": "River Beach Loft · Bob Dylan at the Watermill",
+   "tipo": "Villa",
+   "tipologia": "T1+1",
+   "tier": "Standard",
+   "morada": "Caminho da Azenha, Caminha, Portugal",
+   "concelho": "Caminha",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Azenha (moinho)"
+  },
+  {
+   "codigo": "0051",
+   "nick": "T1+1-Heritage Loft",
+   "titulo": "Heritage Loft – in the Cradle of Portugal",
+   "tipo": "Apartment",
+   "tipologia": "T1+1",
+   "tier": "Standard",
+   "morada": "Rua do Retiro 39, Guimarães, Braga 4810-431, Portugal",
+   "concelho": "Guimarães",
+   "distrito": "Braga",
+   "macro": "Norte",
+   "subcluster": "Guimarães (restante)"
+  },
+  {
+   "codigo": "0034",
+   "nick": "T1+1-Invictus-Porto",
+   "titulo": "Invictus Escape – Jacuzzi & Charm in the City",
+   "tipo": "Apartment",
+   "tipologia": "T1+1",
+   "tier": "Standard",
+   "morada": "Rua dos Bragas 43, Porto, Porto 4050-359, Portugal",
+   "concelho": "Porto",
+   "distrito": "Porto",
+   "macro": "Norte",
+   "subcluster": "Porto (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T1+1-Joe Cocker ATL",
+   "titulo": "River Beach Suite · Joe Cocker at the Watermill",
+   "tipo": "Villa",
+   "tipologia": "T1+1",
+   "tier": "Por confirmar",
+   "morada": "Caminho da Azenha, Caminha, Portugal",
+   "concelho": "Caminha",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Azenha (moinho)"
+  },
+  {
+   "codigo": "",
+   "nick": "T1+1-U2 ATL",
+   "titulo": "U2 Loft at the Riverside Watermill",
+   "tipo": "Villa",
+   "tipologia": "T1+1",
+   "tier": "Por confirmar",
+   "morada": "Caminho da Azenha, Caminha, Portugal",
+   "concelho": "Caminha",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Azenha (moinho)"
+  },
+  {
+   "codigo": "0002",
+   "nick": "T1-Beach Flat",
+   "titulo": "Portugal Active Beach Flat",
+   "tipo": "Apartment",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "morada": "Rua Fernão Martins da Costa 3 R/C, 4935-158 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0009",
+   "nick": "T1-BlueGreen",
+   "titulo": "Portugal Active BlueGreen Beach Apartment",
+   "tipo": "Apartment",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "morada": "Avenida do Cabedelo 161, Viana do Castelo, Viana do Castelo 4935-158, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Cabedelo"
+  },
+  {
+   "codigo": "0033",
+   "nick": "T1-Classic Porto",
+   "titulo": "Classic Meets Modern – Downtown Balcony Retreat",
+   "tipo": "Apartment",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "morada": "Praça do Marquês de Pombal 167, Porto, Porto 4000-391, Portugal",
+   "concelho": "Porto",
+   "distrito": "Porto",
+   "macro": "Norte",
+   "subcluster": "Porto (restante)"
+  },
+  {
+   "codigo": "0043",
+   "nick": "T1-Jardim-QF",
+   "titulo": "Garden House at Fountain Retreat I Pool & Sports",
+   "tipo": "House",
+   "tipologia": "T1",
+   "tier": "Premium",
+   "morada": "Rua da Fonte 101, 4905-356 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta da Fonte"
+  },
+  {
+   "codigo": "0029",
+   "nick": "T1-Ocean Bliss",
+   "titulo": "Ocean Bliss - Beach & BBQ Apartment",
+   "tipo": "Apartment",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "morada": "Avenida do Cabedelo 1821, 4935-160 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Cabedelo"
+  },
+  {
+   "codigo": "0049",
+   "nick": "T1-White Charm",
+   "titulo": "White Charm by the Sea",
+   "tipo": "Apartment",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "morada": "Rua do Sol 207, 4935-580 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0028",
+   "nick": "T1-Yellow Breeze",
+   "titulo": "Yellow Breeze Apartment",
+   "tipo": "Apartment",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "morada": "Avenida do Cabedelo 161, Viana do Castelo, Viana do Castelo District 4935-160, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Cabedelo"
+  },
+  {
+   "codigo": "0039",
+   "nick": "T12-Fountain-QF",
+   "titulo": "Fountain Retreat I Pool & Sports Escape",
+   "tipo": "Villa",
+   "tipologia": "T12",
+   "tier": "Premium",
+   "morada": "Rua da Fonte 101, 4905-356 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta da Fonte"
+  },
+  {
+   "codigo": "0050",
+   "nick": "T2-Barco-Rosé",
+   "titulo": "Rosé Dream Boat by Portugal Active",
+   "tipo": "Boat",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "morada": "Rua de Limia, 4900-405 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0036",
+   "nick": "T2-Blue Tile Porto",
+   "titulo": "Blue Tile Hideaway by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "morada": "Rua de Santa Catarina 435, 4000-452 Porto, Portugal",
+   "concelho": "Porto",
+   "distrito": "Porto",
+   "macro": "Norte",
+   "subcluster": "Porto (restante)"
+  },
+  {
+   "codigo": "0003",
+   "nick": "T2-Cabedelo Duplex",
+   "titulo": "Ocean view Cabedelo Beach Duplex",
+   "tipo": "Apartment",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "morada": "3rd Floor, Nr. 24, Viana do Castelo, Viana do Castelo 4935-158, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Cabedelo"
+  },
+  {
+   "codigo": "0022",
+   "nick": "T2-DivineWavesDuplex",
+   "titulo": "Divine Waves Duplex by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "morada": "Avenida do Cabedelo 1773, Viana do Castelo, Viana do Castelo 4935, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Cabedelo"
+  },
+  {
+   "codigo": "",
+   "nick": "T2-Lumina Duplex",
+   "titulo": "Lumina Duplex by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "morada": "Avenida do Cabedelo 1807, 4935-056 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Cabedelo"
+  },
+  {
+   "codigo": "0067",
+   "nick": "T2-Nature-QPA",
+   "titulo": "The Nature Princess by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T2",
+   "tier": "Premium",
+   "morada": "Quinta de Parada do Vez, Arcos de Valdevez, Portugal, Arcos de Valdevez, Viana do Castelo 4970-261, Portugal",
+   "concelho": "Arcos de Valdevez",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta de Parada do Vez"
+  },
+  {
+   "codigo": "",
+   "nick": "T2-River View",
+   "titulo": "River View by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "morada": "Av. Paulo VI 976, 4935-058 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0042",
+   "nick": "T2-Rosas-QF",
+   "titulo": "Roses House at Fountain Retreat I Pool & Sports",
+   "tipo": "House",
+   "tipologia": "T2",
+   "tier": "Premium",
+   "morada": "Rua da Fonte 101, 4905-356 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta da Fonte"
+  },
+  {
+   "codigo": "0019",
+   "nick": "T2-S. Silvestre-LRH",
+   "titulo": "Lima River - S. Silvestre House",
+   "tipo": "House",
+   "tipologia": "T2",
+   "tier": "Premium",
+   "morada": "Rua Manuela Machado 160, 4925-344 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta Lima River"
+  },
+  {
+   "codigo": "",
+   "nick": "T3-Agra CountryHouse",
+   "titulo": "Agra Country House with Pool by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T3",
+   "tier": "Premium",
+   "morada": "Rua de Vilar 237, 4990-262 Ponte de Lima, Portugal",
+   "concelho": "Ponte de Lima",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Ponte de Lima (restante)"
+  },
+  {
+   "codigo": "0011",
+   "nick": "T3-Bandeira Retreat",
+   "titulo": "Portugal Active Bandeira Retreat",
+   "tipo": "House",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Rua da Bandeira 784, Viana do Castelo, Viana do Castelo 4900-562, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T3-Casa das Dunas",
+   "titulo": "Dunes Beach House with Ocean Views",
+   "tipo": "House",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Rua da Amorosa 928, 4935-580 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0007",
+   "nick": "T3-Countryside House",
+   "titulo": "Countryside House near the Beach and City center",
+   "tipo": "House",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Rua Beco da Tapada 59, 4935-335 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0026",
+   "nick": "T3-EsposendeSeaside",
+   "titulo": "Seaside Urban Retreat – 5 min to Esposende Beach",
+   "tipo": "Apartment",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Avenida Padre Sá Pereira no 13, Marinhas, Portugal, 4740 Esposende, Portugal",
+   "concelho": "Esposende",
+   "distrito": "Braga",
+   "macro": "Norte",
+   "subcluster": "Esposende (restante)"
+  },
+  {
+   "codigo": "0045",
+   "nick": "T3-LighthouseCarreço",
+   "titulo": "Lighthouse View by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Avenida de Montedor n.1026, 4900-279 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0018",
+   "nick": "T3-Moledo Front",
+   "titulo": "Moledo Front Beach with Sunset Views and Pool",
+   "tipo": "House",
+   "tipologia": "T3",
+   "tier": "Premium",
+   "morada": "Rua António Pedro 18a, 4910-232 Caminha, Portugal",
+   "concelho": "Caminha",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Caminha (restante)"
+  },
+  {
+   "codigo": "0031",
+   "nick": "T3-Salty Escape",
+   "titulo": "Salty Escape by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Rua do Portinho 208, 4900 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0027",
+   "nick": "T3-Seabreeze Duplex",
+   "titulo": "Seabreeze Duplex – Beach & Terrace",
+   "tipo": "Apartment",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Avenida do Cabedelo 1773, Viana do Castelo, Viana do Castelo 4935, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Cabedelo"
+  },
+  {
+   "codigo": "0064",
+   "nick": "T3-Shoreline",
+   "titulo": "Shoreline Escape by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Avenida de Banhos 356, Esposende, Braga 4740-202, Portugal",
+   "concelho": "Esposende",
+   "distrito": "Braga",
+   "macro": "Norte",
+   "subcluster": "Esposende (restante)"
+  },
+  {
+   "codigo": "0023",
+   "nick": "T3-Tide Terrace",
+   "titulo": "Tide Terrace Duplex - Sea Escape",
+   "tipo": "Apartment",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Avenida do Cabedelo 1773 n.6, 4935-158 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Cabedelo"
+  },
+  {
+   "codigo": "0030",
+   "nick": "T3-Urban Reflections",
+   "titulo": "Urban Reflections by Portugal Active",
+   "tipo": "Townhouse",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "morada": "Rua Tomás Simões Viana 64, Viana do Castelo, Viana do Castelo 4900, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T4 - Douro Garden",
+   "titulo": "Douro Garden by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T4",
+   "tier": "Standard",
+   "morada": "R. Restauradores 15, 4430-905 Avintes, Portugal",
+   "concelho": "Vila Nova de Gaia",
+   "distrito": "Porto",
+   "macro": "Norte",
+   "subcluster": "Vila Nova de Gaia (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T4 - Sunrise Escape",
+   "titulo": "Sunrise Escape with Pool by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T4",
+   "tier": "Por confirmar",
+   "morada": "Rua da Cova do Ladrão 679, 4900-278 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T4-Azenha ATL",
+   "titulo": "Riverside Watermill House · Private Beach Access",
+   "tipo": "Villa",
+   "tipologia": "T4",
+   "tier": "Por confirmar",
+   "morada": "Caminho da Azenha, Caminha, Portugal",
+   "concelho": "Caminha",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Azenha (moinho)"
+  },
+  {
+   "codigo": "0063",
+   "nick": "T4-Coastal",
+   "titulo": "Coastal Horizon by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T4",
+   "tier": "Standard",
+   "morada": "Avenida do Norte 142, 4935-580 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0005",
+   "nick": "T4-Habitos",
+   "titulo": "Habito's Lodge by Portugal Active · 5 min to Beach & Town",
+   "tipo": "Villa",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "morada": "Tv. da Queimosa 61, 4935-593 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0074",
+   "nick": "T4-Monte do Sossego",
+   "titulo": "Alentejo Rural Farmhouse with Pool and Total Privacy",
+   "tipo": "Villa",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "morada": "Monte do Sossego, 7900-112 Ferreira do Alentejo, Portugal",
+   "concelho": "Ferreira do Alentejo",
+   "distrito": "Beja",
+   "macro": "Alentejo",
+   "subcluster": "Ferreira do Alentejo (restante)"
+  },
+  {
+   "codigo": "0010",
+   "nick": "T4-Slow Living",
+   "titulo": "Slow Living Countryside House by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "morada": "Rua da Cova da Bouça 12, 4990-670 Ponte de Lima, Portugal",
+   "concelho": "Ponte de Lima",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Ponte de Lima (restante)"
+  },
+  {
+   "codigo": "0046",
+   "nick": "T4-Stars View",
+   "titulo": "Stars View by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "morada": "Rua de Gondim 328, 4820 Fafe, Portugal",
+   "concelho": "Fafe",
+   "distrito": "Braga",
+   "macro": "Norte",
+   "subcluster": "Fafe (restante)"
+  },
+  {
+   "codigo": "0032",
+   "nick": "T4-Stone by the Sea",
+   "titulo": "Stone by the Sea – Mountain & Beach Retreat with Pool",
+   "tipo": "Villa",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "morada": "Caminho da Lapa 118, 4900-012 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0008",
+   "nick": "T4-SunsetBeachLodge",
+   "titulo": "Portugal Active Sunset Beach Lodge I Heated Pool",
+   "tipo": "Villa",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "morada": "Rua Fonte das Hortas 77, 4900-278 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0024",
+   "nick": "T4-SãoJuliãoRetreat",
+   "titulo": "São Julião Retreat | Pool, Jacuzzi & Garden Escape",
+   "tipo": "Villa",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "morada": "Rua de Ardegão 404, 4990-535 Ponte de Lima, Portugal",
+   "concelho": "Ponte de Lima",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Ponte de Lima (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T5 - Sunset Cliffs",
+   "titulo": "Sunset Cliffs with Ocean View by Portugal Active",
+   "tipo": "Apartment",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "morada": "Rua Mina do Azeiche, 2445-020 Nazaré, Portugal",
+   "concelho": "Nazaré",
+   "distrito": "Leiria",
+   "macro": "Oeste e Vale do Tejo",
+   "subcluster": "Nazaré (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T5+1 - Canopy House",
+   "titulo": "Canopy House by Portugal Active I Heated Pool",
+   "tipo": "House",
+   "tipologia": "T5+1",
+   "tier": "Por confirmar",
+   "morada": "Rua Rainha Santa Isabel 101, 4785-269 Trofa, Portugal",
+   "concelho": "Trofa",
+   "distrito": "Porto",
+   "macro": "Norte",
+   "subcluster": "Trofa (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T5-Alvarinho Villa",
+   "titulo": "Alvarinho Villa — 5 Suites & Heated Pool",
+   "tipo": "Villa",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "morada": "Rua da Devesa Alta, 4615-209 Amarante, Portugal",
+   "concelho": "Amarante",
+   "distrito": "Porto",
+   "macro": "Norte",
+   "subcluster": "Amarante (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T5-Aura",
+   "titulo": "Villa Aura · Sauna, Gym, 5min Beach & City",
+   "tipo": "Villa",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "morada": "Travessa da Estrada Nova 187, 4935-336 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0037",
+   "nick": "T5-Calejo",
+   "titulo": "Calejo House – Pool & Sports & Grill Retreat",
+   "tipo": "House",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "morada": "EM526 232, 4925-525 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0015",
+   "nick": "T5-Oliveira's Farm",
+   "titulo": "Portugal Active Oliveira's Farm",
+   "tipo": "Villa",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "morada": "Caminho da Brasileira 135, 4935-653 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0025",
+   "nick": "T5-Refúgio Abreu",
+   "titulo": "Abreu Retreat Palace – Luxury, Elegance & Leisure",
+   "tipo": "Villa",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "morada": "Avenida Augusto Correia 54, 4765 Famalicão, Portugal",
+   "concelho": "Famalicão",
+   "distrito": "Braga",
+   "macro": "Norte",
+   "subcluster": "Famalicão (restante)"
+  },
+  {
+   "codigo": "0047",
+   "nick": "T5-Skyline",
+   "titulo": "Skyline Retreat with pool by Portugal Active",
+   "tipo": "Villa",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "morada": "Rua da Catalôa 260, Viana do Castelo, Viana do Castelo 4900, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0004",
+   "nick": "T6-Atlantic Lodge",
+   "titulo": "Portugal Active Atlantic Lodge – Sea View Premium",
+   "tipo": "Villa",
+   "tipologia": "T6",
+   "tier": "Premium",
+   "morada": "Caminho da Estrada Velha 205, 4900 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0014",
+   "nick": "T6-Montaria Lodge",
+   "titulo": "Montaria Lodge by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T6",
+   "tier": "Premium",
+   "morada": "Caminho da Pinheira, 111, 4925-471 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0021",
+   "nick": "T6-S. Salvador-LRH",
+   "titulo": "Lima River - S. Salvador House",
+   "tipo": "House",
+   "tipologia": "T6",
+   "tier": "Premium",
+   "morada": "Rua Manuela Machado 160, 4925-344 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta Lima River"
+  },
+  {
+   "codigo": "",
+   "nick": "T7 - Carcavelos Manor House",
+   "titulo": "Carcavelos Manor House by Portugal Active",
+   "tipo": "House",
+   "tipologia": "T7",
+   "tier": "Luxury",
+   "morada": "Rua Condes de Carcavelos 18, 4730-120 Vila Verde, Portugal",
+   "concelho": "Vila Verde",
+   "distrito": "Braga",
+   "macro": "Norte",
+   "subcluster": "Vila Verde (restante)"
+  },
+  {
+   "codigo": "",
+   "nick": "T7-Azenha ATL",
+   "titulo": "Historic Riverfront Watermill · Private Beach Access",
+   "tipo": "Villa",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "morada": "Caminho da Azenha, Caminha, Portugal",
+   "concelho": "Caminha",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Azenha (moinho)"
+  },
+  {
+   "codigo": "0006",
+   "nick": "T7-Cabedelo Lodge",
+   "titulo": "Portugal Active Cabedelo Beach Lodge | Heated Pool",
+   "tipo": "House",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "morada": "Rua Pero Galego 188, 4935-648 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0017",
+   "nick": "T7-Carreço's Farm",
+   "titulo": "Beach Farm - Pool and Jacuzzi with Sea View",
+   "tipo": "Villa",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "morada": "Rua da Quinta de Cima 116, 4900-281 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0044",
+   "nick": "T7-Casa Senhorial-QF",
+   "titulo": "Senhorial House at Fountain Retreat-Pool & Sports",
+   "tipo": "House",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "morada": "Rua da Fonte 101, 4905-356 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta da Fonte"
+  },
+  {
+   "codigo": "0066",
+   "nick": "T7-Luxury Manor-QPA",
+   "titulo": "The Luxury Manor by Portugal Active",
+   "tipo": "Villa",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "morada": "Quinta de Parada do Vez, 4970-261 Arcos de Valdevez, Portugal",
+   "concelho": "Arcos de Valdevez",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta de Parada do Vez"
+  },
+  {
+   "codigo": "0020",
+   "nick": "T8-LimaRiver-LRH",
+   "titulo": "Lima River Houses by Portugal Active",
+   "tipo": "Villa",
+   "tipologia": "T8",
+   "tier": "Premium",
+   "morada": "Rua Manuela Machado 160, 4925-344 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta Lima River"
+  },
+  {
+   "codigo": "0012",
+   "nick": "T8-Nature Hill Duo",
+   "titulo": "Portugal Active Nature Hill Duo - 10 min Beach",
+   "tipo": "Villa",
+   "tipologia": "T8",
+   "tier": "Premium",
+   "morada": "Estrada de Romãe 680, 4925 Viana do Castelo, Portugal",
+   "concelho": "Viana do Castelo",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Viana do Castelo (restante)"
+  },
+  {
+   "codigo": "0065",
+   "nick": "T9-Luxury&Nature-QPA",
+   "titulo": "Luxury and Nature Retreat with Pool, Jacuzzi & BBQ",
+   "tipo": "Villa",
+   "tipologia": "T9",
+   "tier": "Premium",
+   "morada": "Quinta de Parada do Vez, Arcos de Valdevez, Portugal, Arcos de Valdevez, Viana do Castelo 4970-261, Portugal",
+   "concelho": "Arcos de Valdevez",
+   "distrito": "Viana do Castelo",
+   "macro": "Norte",
+   "subcluster": "Quinta de Parada do Vez"
+  },
+  {
+   "codigo": "0035",
+   "nick": "FRAMED CORNER (SANTA CATARINA)",
+   "titulo": "FRAMED CORNER (SANTA CATARINA)",
+   "tipo": "",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "morada": "Não disponível — confirmar (possível unidade dentro de imóvel já mapeado)",
+   "concelho": "A confirmar",
+   "distrito": "",
+   "macro": "A confirmar",
+   "subcluster": "A confirmar (morada em falta)"
+  },
+  {
+   "codigo": "0048",
+   "nick": "VILLA LUZIA",
+   "titulo": "VILLA LUZIA",
+   "tipo": "",
+   "tipologia": "T3",
+   "tier": "Premium",
+   "morada": "Não disponível — confirmar (possível unidade dentro de imóvel já mapeado)",
+   "concelho": "A confirmar",
+   "distrito": "",
+   "macro": "A confirmar",
+   "subcluster": "A confirmar (morada em falta)"
+  },
+  {
+   "codigo": "0073",
+   "nick": "MADORRA HOUSE I HEATED POOL",
+   "titulo": "MADORRA HOUSE I HEATED POOL",
+   "tipo": "",
+   "tipologia": "T3",
+   "tier": "Premium",
+   "morada": "Não disponível — confirmar (possível unidade dentro de imóvel já mapeado)",
+   "concelho": "A confirmar",
+   "distrito": "",
+   "macro": "A confirmar",
+   "subcluster": "A confirmar (morada em falta)"
+  }
+ ],
+ "internal": [
+  {
+   "nome": "Buganvílias House at Fountain Retreat I Pool & Sports",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "out_in_cost": 28.6,
+   "refresh_cost": 5.72,
+   "daily_cost": 11.44,
+   "deep_cost": 28.6,
+   "minutos_limpeza": 143,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Filigree Plaza by Portugal Active",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "out_in_cost": 28.6,
+   "refresh_cost": 5.72,
+   "daily_cost": 11.44,
+   "deep_cost": 28.6,
+   "minutos_limpeza": 143,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Saltwind Studio by Portugal Active",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "out_in_cost": 28.6,
+   "refresh_cost": 5.72,
+   "daily_cost": 11.44,
+   "deep_cost": 28.6,
+   "minutos_limpeza": 143,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Atlas Hideway by Portugal Active",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "out_in_cost": 28.6,
+   "refresh_cost": 5.72,
+   "daily_cost": 11.44,
+   "deep_cost": 28.6,
+   "minutos_limpeza": 143,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "River Beach Loft · Bob Dylan at the Watermill",
+   "tipologia": "T12",
+   "tier": "Premium",
+   "out_in_cost": 184.6,
+   "refresh_cost": 36.92,
+   "daily_cost": 73.84,
+   "deep_cost": 184.6,
+   "minutos_limpeza": 923,
+   "mileage": true,
+   "mileage_km": 66.2,
+   "mileage_amount": 16.55
+  },
+  {
+   "nome": "Heritage Loft – in the Cradle of Portugal",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "out_in_cost": 28.6,
+   "refresh_cost": 5.72,
+   "daily_cost": 11.44,
+   "deep_cost": 28.6,
+   "minutos_limpeza": 143,
+   "mileage": true,
+   "mileage_km": 157.2,
+   "mileage_amount": 39.3
+  },
+  {
+   "nome": "Invictus Escape – Jacuzzi & Charm in the City",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "out_in_cost": 43.6,
+   "refresh_cost": 8.72,
+   "daily_cost": 17.44,
+   "deep_cost": 43.6,
+   "minutos_limpeza": 218,
+   "mileage": true,
+   "mileage_km": 150.8,
+   "mileage_amount": 37.7
+  },
+  {
+   "nome": "River Beach Suite · Joe Cocker at the Watermill",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "out_in_cost": 43.6,
+   "refresh_cost": 8.72,
+   "daily_cost": 17.44,
+   "deep_cost": 43.6,
+   "minutos_limpeza": 218,
+   "mileage": true,
+   "mileage_km": 66.2,
+   "mileage_amount": 16.55
+  },
+  {
+   "nome": "U2 Loft at the Riverside Watermill",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "out_in_cost": 43.6,
+   "refresh_cost": 8.72,
+   "daily_cost": 17.44,
+   "deep_cost": 43.6,
+   "minutos_limpeza": 218,
+   "mileage": true,
+   "mileage_km": 66.2,
+   "mileage_amount": 16.55
+  },
+  {
+   "nome": "Portugal Active Beach Flat",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "out_in_cost": 42.2,
+   "refresh_cost": 8.44,
+   "daily_cost": 16.88,
+   "deep_cost": 42.2,
+   "minutos_limpeza": 211,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Portugal Active BlueGreen Beach Apartment",
+   "tipologia": "T2",
+   "tier": "Premium",
+   "out_in_cost": 52.6,
+   "refresh_cost": 10.52,
+   "daily_cost": 21.04,
+   "deep_cost": 52.6,
+   "minutos_limpeza": 263,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Classic Meets Modern – Downtown Balcony Retreat",
+   "tipologia": "T2",
+   "tier": "Standard",
+   "out_in_cost": 40.6,
+   "refresh_cost": 8.12,
+   "daily_cost": 16.24,
+   "deep_cost": 40.6,
+   "minutos_limpeza": 203,
+   "mileage": true,
+   "mileage_km": 150.8,
+   "mileage_amount": 37.7
+  },
+  {
+   "nome": "Garden House at Fountain Retreat I Pool & Sports",
+   "tipologia": "T2",
+   "tier": "Premium",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Ocean Bliss - Beach & BBQ Apartment",
+   "tipologia": "T2",
+   "tier": "Premium",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "White Charm by the Sea",
+   "tipologia": "T3",
+   "tier": "Premium",
+   "out_in_cost": 58.6,
+   "refresh_cost": 11.72,
+   "daily_cost": 23.44,
+   "deep_cost": 58.6,
+   "minutos_limpeza": 293,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Yellow Breeze Apartment",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Fountain Retreat I Pool & Sports Escape",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 52.6,
+   "refresh_cost": 10.52,
+   "daily_cost": 21.04,
+   "deep_cost": 52.6,
+   "minutos_limpeza": 263,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Rosé Dream Boat by Portugal Active",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Blue Tile Hideaway by Portugal Active",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 46.6,
+   "refresh_cost": 9.32,
+   "daily_cost": 18.64,
+   "deep_cost": 46.6,
+   "minutos_limpeza": 233,
+   "mileage": true,
+   "mileage_km": 150.8,
+   "mileage_amount": 37.7
+  },
+  {
+   "nome": "Ocean view Cabedelo Beach Duplex",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Divine Waves Duplex by Portugal Active",
+   "tipologia": "T3",
+   "tier": "Premium",
+   "out_in_cost": 64.6,
+   "refresh_cost": 12.92,
+   "daily_cost": 25.84,
+   "deep_cost": 64.6,
+   "minutos_limpeza": 323,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Lumina Duplex by Portugal Active",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "The Nature Princess by Portugal Active",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": true,
+   "mileage_km": 95.2,
+   "mileage_amount": 23.8
+  },
+  {
+   "nome": "River View by Portugal Active",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Roses House at Fountain Retreat I Pool & Sports",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 49.6,
+   "refresh_cost": 9.92,
+   "daily_cost": 19.84,
+   "deep_cost": 49.6,
+   "minutos_limpeza": 248,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Lima River - S. Silvestre House",
+   "tipologia": "T3",
+   "tier": "Standard",
+   "out_in_cost": 52.6,
+   "refresh_cost": 10.52,
+   "daily_cost": 21.04,
+   "deep_cost": 52.6,
+   "minutos_limpeza": 263,
+   "mileage": true,
+   "mileage_km": 23,
+   "mileage_amount": 5.75
+  },
+  {
+   "nome": "Agra Country House with Pool by Portugal Active",
+   "tipologia": "T4",
+   "tier": "Standard",
+   "out_in_cost": 51.2,
+   "refresh_cost": 10.24,
+   "daily_cost": 20.48,
+   "deep_cost": 51.2,
+   "minutos_limpeza": 256,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Portugal Active Bandeira Retreat",
+   "tipologia": "T4",
+   "tier": "Standard",
+   "out_in_cost": 51.2,
+   "refresh_cost": 10.24,
+   "daily_cost": 20.48,
+   "deep_cost": 51.2,
+   "minutos_limpeza": 256,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Dunes Beach House with Ocean Views",
+   "tipologia": "T4",
+   "tier": "Standard",
+   "out_in_cost": 57.2,
+   "refresh_cost": 11.44,
+   "daily_cost": 22.88,
+   "deep_cost": 57.2,
+   "minutos_limpeza": 286,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Countryside House near the Beach and City center",
+   "tipologia": "T4",
+   "tier": "Standard",
+   "out_in_cost": 52.6,
+   "refresh_cost": 10.52,
+   "daily_cost": 21.04,
+   "deep_cost": 52.6,
+   "minutos_limpeza": 263,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Seaside Urban Retreat – 5 min to Esposende Beach",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "out_in_cost": 57.2,
+   "refresh_cost": 11.44,
+   "daily_cost": 22.88,
+   "deep_cost": 57.2,
+   "minutos_limpeza": 286,
+   "mileage": true,
+   "mileage_km": 53.4,
+   "mileage_amount": 13.35
+  },
+  {
+   "nome": "Lighthouse View by Portugal Active",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "out_in_cost": 61.6,
+   "refresh_cost": 12.32,
+   "daily_cost": 24.64,
+   "deep_cost": 61.6,
+   "minutos_limpeza": 308,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Moledo Front Beach with Sunset Views and Pool",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "out_in_cost": 55.6,
+   "refresh_cost": 11.12,
+   "daily_cost": 22.24,
+   "deep_cost": 55.6,
+   "minutos_limpeza": 278,
+   "mileage": true,
+   "mileage_km": 66.2,
+   "mileage_amount": 16.55
+  },
+  {
+   "nome": "Salty Escape by Portugal Active",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "out_in_cost": 61.6,
+   "refresh_cost": 12.32,
+   "daily_cost": 24.64,
+   "deep_cost": 61.6,
+   "minutos_limpeza": 308,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Seabreeze Duplex – Beach & Terrace",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "out_in_cost": 58.6,
+   "refresh_cost": 11.72,
+   "daily_cost": 23.44,
+   "deep_cost": 58.6,
+   "minutos_limpeza": 293,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Shoreline Escape by Portugal Active",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "out_in_cost": 58.6,
+   "refresh_cost": 11.72,
+   "daily_cost": 23.44,
+   "deep_cost": 58.6,
+   "minutos_limpeza": 293,
+   "mileage": true,
+   "mileage_km": 53.4,
+   "mileage_amount": 13.35
+  },
+  {
+   "nome": "Tide Terrace Duplex - Sea Escape",
+   "tipologia": "T4",
+   "tier": "Premium",
+   "out_in_cost": 61.6,
+   "refresh_cost": 12.32,
+   "daily_cost": 24.64,
+   "deep_cost": 61.6,
+   "minutos_limpeza": 308,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Urban Reflections by Portugal Active",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "out_in_cost": 72.2,
+   "refresh_cost": 14.44,
+   "daily_cost": 28.88,
+   "deep_cost": 72.2,
+   "minutos_limpeza": 361,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Douro Garden by Portugal Active",
+   "tipologia": "T5+1",
+   "tier": "Standard",
+   "out_in_cost": 61.6,
+   "refresh_cost": 12.32,
+   "daily_cost": 24.64,
+   "deep_cost": 61.6,
+   "minutos_limpeza": 308,
+   "mileage": true,
+   "mileage_km": 156,
+   "mileage_amount": 39
+  },
+  {
+   "nome": "Sunrise Escape with Pool by Portugal Active",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "out_in_cost": 72.2,
+   "refresh_cost": 14.44,
+   "daily_cost": 28.88,
+   "deep_cost": 72.2,
+   "minutos_limpeza": 361,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Riverside Watermill House · Private Beach Access",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "out_in_cost": 66.2,
+   "refresh_cost": 13.24,
+   "daily_cost": 26.48,
+   "deep_cost": 66.2,
+   "minutos_limpeza": 331,
+   "mileage": true,
+   "mileage_km": 66.2,
+   "mileage_amount": 16.55
+  },
+  {
+   "nome": "Coastal Horizon by Portugal Active",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "out_in_cost": 67.6,
+   "refresh_cost": 13.52,
+   "daily_cost": 27.04,
+   "deep_cost": 67.6,
+   "minutos_limpeza": 338,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Habito's Lodge by Portugal Active · 5 min to Beach & Town",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "out_in_cost": 73.6,
+   "refresh_cost": 14.72,
+   "daily_cost": 29.44,
+   "deep_cost": 73.6,
+   "minutos_limpeza": 368,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Alentejo Rural Farmhouse with Pool and Total Privacy",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "out_in_cost": 70.6,
+   "refresh_cost": 14.12,
+   "daily_cost": 28.24,
+   "deep_cost": 70.6,
+   "minutos_limpeza": 353,
+   "mileage": true,
+   "mileage_km": 920,
+   "mileage_amount": 230
+  },
+  {
+   "nome": "Slow Living Countryside House by Portugal Active",
+   "tipologia": "T5",
+   "tier": "Premium",
+   "out_in_cost": 70.6,
+   "refresh_cost": 14.12,
+   "daily_cost": 28.24,
+   "deep_cost": 70.6,
+   "minutos_limpeza": 353,
+   "mileage": true,
+   "mileage_km": 59.2,
+   "mileage_amount": 14.8
+  },
+  {
+   "nome": "Stars View by Portugal Active",
+   "tipologia": "T6",
+   "tier": "Premium",
+   "out_in_cost": 85.6,
+   "refresh_cost": 17.12,
+   "daily_cost": 34.24,
+   "deep_cost": 85.6,
+   "minutos_limpeza": 428,
+   "mileage": true,
+   "mileage_km": 190,
+   "mileage_amount": 47.5
+  },
+  {
+   "nome": "Stone by the Sea – Mountain & Beach Retreat with Pool",
+   "tipologia": "T6",
+   "tier": "Premium",
+   "out_in_cost": 82.6,
+   "refresh_cost": 16.52,
+   "daily_cost": 33.04,
+   "deep_cost": 82.6,
+   "minutos_limpeza": 413,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Portugal Active Sunset Beach Lodge I Heated Pool",
+   "tipologia": "T6",
+   "tier": "Premium",
+   "out_in_cost": 85.6,
+   "refresh_cost": 17.12,
+   "daily_cost": 34.24,
+   "deep_cost": 85.6,
+   "minutos_limpeza": 428,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "São Julião Retreat | Pool, Jacuzzi & Garden Escape",
+   "tipologia": "T7",
+   "tier": "Luxury",
+   "out_in_cost": 108.2,
+   "refresh_cost": 21.64,
+   "daily_cost": 43.28,
+   "deep_cost": 108.2,
+   "minutos_limpeza": 541,
+   "mileage": true,
+   "mileage_km": 59.2,
+   "mileage_amount": 14.8
+  },
+  {
+   "nome": "Sunset Cliffs with Ocean View by Portugal Active",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "out_in_cost": 114.2,
+   "refresh_cost": 22.84,
+   "daily_cost": 45.68,
+   "deep_cost": 114.2,
+   "minutos_limpeza": 571,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Canopy House by Portugal Active I Heated Pool",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "out_in_cost": 91.6,
+   "refresh_cost": 18.32,
+   "daily_cost": 36.64,
+   "deep_cost": 91.6,
+   "minutos_limpeza": 458,
+   "mileage": true,
+   "mileage_km": 124,
+   "mileage_amount": 31
+  },
+  {
+   "nome": "Alvarinho Villa — 5 Suites & Heated Pool",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "out_in_cost": 91.6,
+   "refresh_cost": 18.32,
+   "daily_cost": 36.64,
+   "deep_cost": 91.6,
+   "minutos_limpeza": 458,
+   "mileage": true,
+   "mileage_km": 252,
+   "mileage_amount": 63
+  },
+  {
+   "nome": "Villa Aura · Sauna, Gym, 5min Beach & City",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "out_in_cost": 103.6,
+   "refresh_cost": 20.72,
+   "daily_cost": 41.44,
+   "deep_cost": 103.6,
+   "minutos_limpeza": 518,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Calejo House – Pool & Sports & Grill Retreat",
+   "tipologia": "T7",
+   "tier": "Premium",
+   "out_in_cost": 103.6,
+   "refresh_cost": 20.72,
+   "daily_cost": 41.44,
+   "deep_cost": 103.6,
+   "minutos_limpeza": 518,
+   "mileage": true,
+   "mileage_km": 23,
+   "mileage_amount": 5.75
+  },
+  {
+   "nome": "Portugal Active Oliveira's Farm",
+   "tipologia": "T8",
+   "tier": "Premium",
+   "out_in_cost": 118.6,
+   "refresh_cost": 23.72,
+   "daily_cost": 47.44,
+   "deep_cost": 118.6,
+   "minutos_limpeza": 593,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Abreu Retreat Palace – Luxury, Elegance & Leisure",
+   "tipologia": "T8",
+   "tier": "Premium",
+   "out_in_cost": 115.6,
+   "refresh_cost": 23.12,
+   "daily_cost": 46.24,
+   "deep_cost": 115.6,
+   "minutos_limpeza": 578,
+   "mileage": true,
+   "mileage_km": 141.4,
+   "mileage_amount": 35.35
+  },
+  {
+   "nome": "Skyline Retreat with pool by Portugal Active",
+   "tipologia": "T9",
+   "tier": "Premium",
+   "out_in_cost": 139.6,
+   "refresh_cost": 27.92,
+   "daily_cost": 55.84,
+   "deep_cost": 139.6,
+   "minutos_limpeza": 698,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Portugal Active Atlantic Lodge – Sea View Premium",
+   "tipologia": "T1",
+   "tier": "Standard",
+   "out_in_cost": 28.6,
+   "refresh_cost": 5.72,
+   "daily_cost": 11.44,
+   "deep_cost": 28.6,
+   "minutos_limpeza": 143,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Montaria Lodge by Portugal Active",
+   "tipologia": "T3",
+   "tier": "Premium",
+   "out_in_cost": 52.6,
+   "refresh_cost": 10.52,
+   "daily_cost": 21.04,
+   "deep_cost": 52.6,
+   "minutos_limpeza": 263,
+   "mileage": false,
+   "mileage_km": null,
+   "mileage_amount": 0
+  },
+  {
+   "nome": "Lima River - S. Salvador House",
+   "tipologia": "T3",
+   "tier": "Premium",
+   "out_in_cost": 52.6,
+   "refresh_cost": 10.52,
+   "daily_cost": 21.04,
+   "deep_cost": 52.6,
+   "minutos_limpeza": 263,
+   "mileage": true,
+   "mileage_km": 23,
+   "mileage_amount": 5.75
+  }
+ ],
+ "external_suppliers": [
+  {
+   "nome": "5 estrelas",
+   "area_atuacao": [
+    "Viana do Castelo"
+   ],
+   "estado": "Não activo",
+   "capacidade": null,
+   "precos": {
+    "T1": 35.7,
+    "T2": 56.1,
+    "T3": 75.65,
+    "T4": 106.25,
+    "T5": 127.5,
+    "T6": 157.25,
+    "T7": 187,
+    "T8": 212.5,
+    "T9": 242.25
+   },
+   "preco_hora": null,
+   "observacoes": ""
+  },
+  {
+   "nome": "Addevico & Costa Lda",
+   "area_atuacao": [
+    "Porto",
+    "Vila Nova de Gaia"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {
+    "T0": 29.27,
+    "T1": 34.15,
+    "T2": 39.02,
+    "T3": 43.9,
+    "T4": 48.78,
+    "T5": 58.54,
+    "T6": 71.54
+   },
+   "preco_hora": null,
+   "observacoes": "Lavandaria própria incluída no preço / Acesso ao Guesty"
+  },
+  {
+   "nome": "Aloja&Brilho",
+   "area_atuacao": [
+    "Barreiro"
+   ],
+   "estado": "Novo — a confirmar",
+   "capacidade": null,
+   "precos": {
+    "T0": 32,
+    "T1": 38.7,
+    "T2": 50,
+    "T3": 58,
+    "T4": 64,
+    "T5": 74
+   },
+   "preco_hora": null,
+   "observacoes": "Nova propriedade a entrar no Barreiro (Península de Setúbal). One-stop-shop — preço de Limpeza acima; inclui também Lavandaria (T0-T2: 12€, T3: 20€, T4: 24€, T5: 28€) e Welcome Kit (T0-T2: 12€, T3-T5: 15€) no mesmo fornecedor — ver aba \"Fornecedores Externos\"."
+  },
+  {
+   "nome": "Clareza total",
+   "area_atuacao": [
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {},
+   "preco_hora": 12,
+   "observacoes": "O valor acrescenta despesas de deslocação sendo fora da nossa área."
+  },
+  {
+   "nome": "Cristina Araújo & Araújo, Lda",
+   "area_atuacao": [
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {},
+   "preco_hora": null,
+   "observacoes": ""
+  },
+  {
+   "nome": "Daniela Santos",
+   "area_atuacao": [
+    "Delães",
+    "Fafe",
+    "Guimarães",
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {},
+   "preco_hora": 15,
+   "observacoes": "Fala inglês, francês e espanhol"
+  },
+  {
+   "nome": "EficazService - Roberta",
+   "area_atuacao": [
+    "Viana do Castelo"
+   ],
+   "estado": "Activo",
+   "capacidade": null,
+   "precos": {
+    "T0": 35,
+    "T1": 35,
+    "T2": 58,
+    "T3": 79
+   },
+   "preco_hora": null,
+   "observacoes": "Ao fim de semana custa mais 14€ por propriedade"
+  },
+  {
+   "nome": "Essência e Brilho",
+   "area_atuacao": [
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {},
+   "preco_hora": null,
+   "observacoes": ""
+  },
+  {
+   "nome": "Jani-King Portugal",
+   "area_atuacao": [
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {},
+   "preco_hora": null,
+   "observacoes": "Ver email com preçário"
+  },
+  {
+   "nome": "Lopes da Silva & Lopes da Silva, Lda",
+   "area_atuacao": [
+    "Alentejo"
+   ],
+   "estado": "Activo",
+   "capacidade": null,
+   "precos": {},
+   "preco_hora": 12.5,
+   "observacoes": "Lavandaria a 1,5€ (sem IVA) por peça / Preço de fds 14,50€ / Tempo médio de limpeza 12 horas"
+  },
+  {
+   "nome": "Maison Eclait",
+   "area_atuacao": [
+    "Norte (especialmente Vale do Sousa)"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {
+    "T0": 55,
+    "T1": 110,
+    "T2": 165,
+    "T3": 220,
+    "T4": 275,
+    "T5": 330
+   },
+   "preco_hora": null,
+   "observacoes": "Parceiro externo de lavandaria / Asseguramos pequenas intervenções (ex.: substituição de lâmpadas) / Disponibilizamos, mediante orçamento:  •Limpeza de sofás, colchões e têxteis  •Limpeza de exteriores (máquina de pressão)  •Limpezas mais profundas / 24h a 72h"
+  },
+  {
+   "nome": "North Clean",
+   "area_atuacao": [
+    "Braga",
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {
+    "T0": 45,
+    "T1": 55,
+    "T2": 65,
+    "T3": 75,
+    "T4": 90
+   },
+   "preco_hora": null,
+   "observacoes": "Preços já com IVA / T4 ou superior: sob orçamento / Limpezas com áreas exteriores/piscina: acresce valor conforme dimensão / Aviso mínimo de 48 horas de antecedência"
+  },
+  {
+   "nome": "Oceano Épico",
+   "area_atuacao": [
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {
+    "T1": 45,
+    "T2": 60,
+    "T3": 75,
+    "T4": 90
+   },
+   "preco_hora": null,
+   "observacoes": ""
+  },
+  {
+   "nome": "SM-Limpezas",
+   "area_atuacao": [
+    "Viana do Castelo",
+    "Vila Praia de Âncora"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {
+    "T0": 150,
+    "T1": 150,
+    "T2": 150,
+    "T3": 150,
+    "T4": 200,
+    "T5": 250
+   },
+   "preco_hora": 15,
+   "observacoes": "Disponível na 1ª semana de abril"
+  },
+  {
+   "nome": "Susana Costa Ribeiro Unipessoal Lda",
+   "area_atuacao": [
+    "Porto"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {
+    "T0": 36.59,
+    "T1": 44.72,
+    "T2": 52.85,
+    "T3": 60.98
+   },
+   "preco_hora": null,
+   "observacoes": "Tem preçário Standard e Completo (ver email)"
+  },
+  {
+   "nome": "Vez Limpa",
+   "area_atuacao": [
+    "Caminha",
+    "Ponte de Lima",
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {},
+   "preco_hora": 11.5,
+   "observacoes": "Disponível na 1ª semana de abril / À quinta-feira, é enviado o mapa de trabalho"
+  },
+  {
+   "nome": "Viana do Castelo Limpezas",
+   "area_atuacao": [
+    "Viana do Castelo"
+   ],
+   "estado": "Não confirmado",
+   "capacidade": null,
+   "precos": {},
+   "preco_hora": null,
+   "observacoes": ""
+  }
+ ],
+ "daniela_sonia": [
+  {
+   "codigo": "0040",
+   "nick": "T0-Buganvílias-QF",
+   "preco": 30.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0041",
+   "nick": "T0-Fonte-QF",
+   "preco": 30.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0002",
+   "nick": "T1-Beach Flat",
+   "preco": 45.0,
+   "estado": "Negociado",
+   "notas": "1h30-1h45/2pax"
+  },
+  {
+   "codigo": "0009",
+   "nick": "T1-BlueGreen",
+   "preco": 45.0,
+   "estado": "Negociado",
+   "notas": "1h30-1h45/2pax"
+  },
+  {
+   "codigo": "0043",
+   "nick": "T1-Jardim-QF",
+   "preco": 40.0,
+   "estado": "Valor Final (fixo)",
+   "notas": "1h30/2pax"
+  },
+  {
+   "codigo": "0029",
+   "nick": "T1-Ocean Bliss",
+   "preco": 45.0,
+   "estado": "Negociado",
+   "notas": "1h30-1h45/2pax"
+  },
+  {
+   "codigo": "0049",
+   "nick": "T1-White Charm",
+   "preco": 45.0,
+   "estado": "Negociado",
+   "notas": "1h30-1h45/2pax"
+  },
+  {
+   "codigo": "0028",
+   "nick": "T1-Yellow Breeze",
+   "preco": 45.0,
+   "estado": "Negociado",
+   "notas": "1h30-1h45/2pax"
+  },
+  {
+   "codigo": "",
+   "nick": "T1+1 - Atlas Hideway",
+   "preco": 55.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0051",
+   "nick": "T1+1-Heritage Loft",
+   "preco": 55.0,
+   "estado": "Negociado",
+   "notas": "1h45-2h/2pax"
+  },
+  {
+   "codigo": "",
+   "nick": "T1+1-Bob Dylan ATL",
+   "preco": 50.0,
+   "estado": "Proposta PA (pendente)",
+   "notas": ""
+  },
+  {
+   "codigo": "",
+   "nick": "T1+1-Joe Cocker ATL",
+   "preco": 50.0,
+   "estado": "Proposta PA (pendente)",
+   "notas": ""
+  },
+  {
+   "codigo": "",
+   "nick": "T1+1-U2 ATL",
+   "preco": 50.0,
+   "estado": "Proposta PA (pendente)",
+   "notas": ""
+  },
+  {
+   "codigo": "0039",
+   "nick": "T12-Fountain-QF",
+   "preco": 420.0,
+   "estado": "Valor Final (fixo)",
+   "notas": "7h/5pax"
+  },
+  {
+   "codigo": "0050",
+   "nick": "T2-Barco-Rosé",
+   "preco": 75.0,
+   "estado": "Negociado",
+   "notas": ""
+  },
+  {
+   "codigo": "0003",
+   "nick": "T2-Cabedelo Duplex",
+   "preco": 75.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0042",
+   "nick": "T2-Rosas-QF",
+   "preco": 50.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0022",
+   "nick": "T2-DivineWavesDuplex",
+   "preco": 75.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0019",
+   "nick": "T2-S. Silvestre-LRH",
+   "preco": 90.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "",
+   "nick": "T2-Lumina Duplex",
+   "preco": 60.0,
+   "estado": "Proposta PA (pendente)",
+   "notas": ""
+  },
+  {
+   "codigo": "0067",
+   "nick": "T2-Nature-QPA",
+   "preco": 120.0,
+   "estado": "Negociado",
+   "notas": "2h/4pax"
+  },
+  {
+   "codigo": "",
+   "nick": "T2-River View",
+   "preco": 75.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0026",
+   "nick": "T3-EsposendeSeaside",
+   "preco": 90.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0011",
+   "nick": "T3-Bandeira Retreat",
+   "preco": 90.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0007",
+   "nick": "T3-Countryside House",
+   "preco": 90.0,
+   "estado": "Proposta PA (pendente)",
+   "notas": ""
+  },
+  {
+   "codigo": "0045",
+   "nick": "T3-LighthouseCarreço",
+   "preco": 120.0,
+   "estado": "Negociado",
+   "notas": "4h/2pax"
+  },
+  {
+   "codigo": "0031",
+   "nick": "T3-Salty Escape",
+   "preco": 75.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0027",
+   "nick": "T3-Seabreeze Duplex",
+   "preco": 90.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0064",
+   "nick": "T3-Shoreline",
+   "preco": 90.0,
+   "estado": "Proposta PA (pendente)",
+   "notas": ""
+  },
+  {
+   "codigo": "0023",
+   "nick": "T3-Tide Terrace",
+   "preco": 120.0,
+   "estado": "Negociado",
+   "notas": "4h/2pax"
+  },
+  {
+   "codigo": "0030",
+   "nick": "T3-Urban Reflections",
+   "preco": 90.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "",
+   "nick": "T3-Casa das Dunas",
+   "preco": 180.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0063",
+   "nick": "T4-Coastal",
+   "preco": 225.0,
+   "estado": "Negociado",
+   "notas": "4h/4pax"
+  },
+  {
+   "codigo": "0005",
+   "nick": "T4-Habitos",
+   "preco": 180.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0018",
+   "nick": "T3-Moledo Front",
+   "preco": 180.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0024",
+   "nick": "T4-SãoJuliãoRetreat",
+   "preco": 225.0,
+   "estado": "Negociado",
+   "notas": "4h/4pax"
+  },
+  {
+   "codigo": "0010",
+   "nick": "T4-Slow Living",
+   "preco": 180.0,
+   "estado": "Proposta PA (pendente)",
+   "notas": ""
+  },
+  {
+   "codigo": "0046",
+   "nick": "T4-Stars View",
+   "preco": 225.0,
+   "estado": "Negociado",
+   "notas": "4h/4pax"
+  },
+  {
+   "codigo": "0032",
+   "nick": "T4-Stone by the Sea",
+   "preco": 200.0,
+   "estado": "Negociado",
+   "notas": "4h/4pax"
+  },
+  {
+   "codigo": "0008",
+   "nick": "T4-SunsetBeachLodge",
+   "preco": 225.0,
+   "estado": "Negociado",
+   "notas": "4h/4pax"
+  },
+  {
+   "codigo": "",
+   "nick": "T4-Azenha ATL",
+   "preco": 180.0,
+   "estado": "Proposta PA (pendente)",
+   "notas": ""
+  },
+  {
+   "codigo": "0037",
+   "nick": "T5-Calejo",
+   "preco": 250.0,
+   "estado": "Negociado",
+   "notas": "4h/5pax"
+  },
+  {
+   "codigo": "0015",
+   "nick": "T5-Oliveira's Farm",
+   "preco": 250.0,
+   "estado": "Negociado",
+   "notas": "4h/5pax"
+  },
+  {
+   "codigo": "0025",
+   "nick": "T5-Refúgio Abreu",
+   "preco": 350.0,
+   "estado": "Negociado",
+   "notas": "5h/5pax"
+  },
+  {
+   "codigo": "0047",
+   "nick": "T5-Skyline",
+   "preco": 320.0,
+   "estado": "Negociado",
+   "notas": "5h/5pax"
+  },
+  {
+   "codigo": "0004",
+   "nick": "T6-Atlantic Lodge",
+   "preco": 240.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0021",
+   "nick": "T6-S. Salvador-LRH",
+   "preco": 285.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0014",
+   "nick": "T6-Montaria Lodge",
+   "preco": 225.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0006",
+   "nick": "T7-Cabedelo Lodge",
+   "preco": 270.0,
+   "estado": "Negociado",
+   "notas": ""
+  },
+  {
+   "codigo": "0017",
+   "nick": "T7-Carreço's Farm",
+   "preco": 240.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "",
+   "nick": "T7 - Carcavelos Manor House",
+   "preco": 375.0,
+   "estado": "Negociado",
+   "notas": "5h/5pax"
+  },
+  {
+   "codigo": "0044",
+   "nick": "T7-Casa Senhorial-QF",
+   "preco": 270.0,
+   "estado": "Negociado",
+   "notas": ""
+  },
+  {
+   "codigo": "0066",
+   "nick": "T7-Luxury Manor-QPA",
+   "preco": 300.0,
+   "estado": "Negociado",
+   "notas": ""
+  },
+  {
+   "codigo": "",
+   "nick": "T7-Azenha ATL",
+   "preco": 270.0,
+   "estado": "Negociado",
+   "notas": ""
+  },
+  {
+   "codigo": "0020",
+   "nick": "T8-LimaRiver-LRH",
+   "preco": 375.0,
+   "estado": "Negociado",
+   "notas": "7h/5pax"
+  },
+  {
+   "codigo": "0012",
+   "nick": "T8-Nature Hill Duo",
+   "preco": 300.0,
+   "estado": "Valor Final (fixo)",
+   "notas": ""
+  },
+  {
+   "codigo": "0065",
+   "nick": "T9-Luxury&Nature-QPA",
+   "preco": 420.0,
+   "estado": "Negociado",
+   "notas": "7h/5pax"
+  }
+ ]
+}

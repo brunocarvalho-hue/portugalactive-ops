@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% block title %}SLA{% endblock %}
+{% block content %}
+<h1>SLA — Cumprimento por Fornecedor</h1>
+<p class="small-note" style="margin-bottom:16px;">
+  <a href="{{ url_for('sla_dashboard') }}">Dashboard</a> ·
+  {% if g.user.role == 'admin' %}<a href="{{ url_for('sla_rules_page') }}">Regras</a> ·{% endif %}
+  <a href="{{ url_for('sla_reviews') }}">Importar Reviews</a>
+</p>
+<div class="access-note">Pontualidade (cumprimento do horário), Turnaround (garantia de conclusão a tempo do próximo check-in) e Qualidade (a partir das reviews importadas) — as 3 métricas de SLA globais.</div>
+
+<div class="card">
+  <table>
+    <thead><tr><th>Fornecedor</th><th>Registos SLA</th><th>% Cumprimento</th><th>Nota média limpeza</th><th></th></tr></thead>
+    <tbody>
+    {% for st in stats %}
+      <tr>
+        <td>{{ st.supplier.nome }}</td>
+        <td>{{ st.total }}</td>
+        <td>
+          {% if st.pct is none %}<span class="small-note">sem registos</span>
+          {% else %}<span class="badge badge-{{ 'ok' if st.pct>=90 else ('atencao' if st.pct>=70 else 'critico') }}">{{ st.pct }}%</span>{% endif %}
+        </td>
+        <td>{% if st.avg_rating %}{{ st.avg_rating }} / 5{% else %}<span class="small-note">—</span>{% endif %}</td>
+        <td><a class="btn btn-ghost btn-small" href="{{ url_for('settings_supplier_edit', supplier_id=st.supplier.id) }}">Ver fornecedor</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="card">
+  <h2>Regras de SLA ativas</h2>
+  {% if rules %}
+  <table>
+    <thead><tr><th>Métrica</th><th>Descrição</th><th>Limite</th><th>Penalização</th></tr></thead>
+    <tbody>
+    {% for r in rules %}
+      <tr>
+        <td><span class="pill">{{ r.metric }}</span></td>
+        <td>{{ r.descricao }}</td>
+        <td>{{ r.limite }}</td>
+        <td>{{ r.penalizacao or '—' }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="sub">Sem regras ativas.</p>
+  {% endif %}
+</div>
+{% endblock %}
